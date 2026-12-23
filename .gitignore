@@ -44,3 +44,4 @@ Agents.md
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
